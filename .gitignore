@@ -1,0 +1,55 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.exe
+*.spec.log
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+config.json
+secrets.json
+api_keys.json
+
+# Runtime outputs
+outputs/
+output/
+logs/
+cache/
+tmp/
+temp/
+*.log
+
+# Private documents
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.pptx
+*.epub
+
+# Legacy / local backup
+legacy_main_uploaded.py
+archive/
+*.bak
+*.tmp
+
+# System
+.DS_Store
+Thumbs.db
